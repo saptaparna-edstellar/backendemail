@@ -1,0 +1,4 @@
+<h1>Appointment Cancelled</h1>
+<p>Hi <%= @appointment.patient.name %>,</p>
+<p>Your appointment with Dr. <%= @appointment.doctor.name %> on <strong><%= @appointment.date.strftime("%d %B %Y, %I:%M %p") %></strong> has been cancelled.</p>
+<p>Sorry for the inconvenience.<br/>Hospital App</p>

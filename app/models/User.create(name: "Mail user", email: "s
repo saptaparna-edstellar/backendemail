@@ -1,0 +1,1 @@
+User.create(name: "Mail user", email: "saptaparnabhattacharjee33@gmail.com", password: "123456", role: "patient")
